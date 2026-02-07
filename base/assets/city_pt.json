@@ -1,0 +1,112 @@
+{
+  "BR": [
+    {
+      "code": "AC",
+      "city": "Acre"
+    },
+    {
+      "code": "AL",
+      "city": "Alagoas"
+    },
+    {
+      "code": "AP",
+      "city": "Amapá"
+    },
+    {
+      "code": "AM",
+      "city": "Amazonas"
+    },
+    {
+      "code": "BA",
+      "city": "Bahia"
+    },
+    {
+      "code": "CE",
+      "city": "Ceará"
+    },
+    {
+      "code": "ES",
+      "city": "Espírito Santo"
+    },
+    {
+      "code": "GO",
+      "city": "Goiás"
+    },
+    {
+      "code": "MA",
+      "city": "Maranhão"
+    },
+    {
+      "code": "MT",
+      "city": "Mato Grosso"
+    },
+    {
+      "code": "MS",
+      "city": "Mato Grosso do Sul"
+    },
+    {
+      "code": "MG",
+      "city": "Minas Gerais"
+    },
+    {
+      "code": "PA",
+      "city": "Pará"
+    },
+    {
+      "code": "PB",
+      "city": "Paraíba"
+    },
+    {
+      "code": "PR",
+      "city": "Paraná"
+    },
+    {
+      "code": "PE",
+      "city": "Pernambuco"
+    },
+    {
+      "code": "PI",
+      "city": "Piauí"
+    },
+    {
+      "code": "RJ",
+      "city": "Rio de Janeiro"
+    },
+    {
+      "code": "RN",
+      "city": "Rio Grande do Norte"
+    },
+    {
+      "code": "RS",
+      "city": "Rio Grande do Sul"
+    },
+    {
+      "code": "RO",
+      "city": "Rondônia"
+    },
+    {
+      "code": "RR",
+      "city": "Roraima"
+    },
+    {
+      "code": "SC",
+      "city": "Santa Catarina"
+    },
+    {
+      "code": "SP",
+      "city": "São Paulo"
+    },
+    {
+      "code": "SE",
+      "city": "Sergipe"
+    },
+    {
+      "code": "TO",
+      "city": "Tocantins"
+    },
+    {
+      "code": "DF",
+      "city": "Distrito Federal"
+    }
+  ]
+}

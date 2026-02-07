@@ -1,0 +1,427 @@
+[
+    {
+      "key": "DZ",
+      "country": "Algérie"
+    },
+    {
+      "key": "AO",
+      "country": "Angola"
+    },
+    {
+      "key": "AR",
+      "country": "Argentine"
+    },
+    {
+      "key": "AU",
+      "country": "Australie"
+    },
+    {
+      "key": "AT",
+      "country": "Autriche"
+    },
+    {
+      "key": "AZ",
+      "country": "Azerbaïdjan"
+    },
+    {
+      "key": "BH",
+      "country": "Bahreïn"
+    },
+    {
+      "key": "BD",
+      "country": "Bangladesh"
+    },
+    {
+      "key": "BE",
+      "country": "Belgique"
+    },
+    {
+      "key": "BW",
+      "country": "Botswana"
+    },
+    {
+      "key": "BG",
+      "country": "Bulgarie"
+    },
+    {
+      "key": "BI",
+      "country": "Burundi"
+    },
+    {
+      "key": "BR",
+      "country": "Brésil"
+    },
+    {
+      "key": "CV",
+      "country": "Cap-Vert"
+    },
+    {
+      "key": "CM",
+      "country": "Cameroun"
+    },
+    {
+      "key": "CA",
+      "country": "Canada"
+    },
+    {
+      "key": "TD",
+      "country": "Tchad"
+    },
+    {
+      "key": "HR",
+      "country": "Croatie"
+    },
+    {
+      "key": "CZ",
+      "country": "Tchéquie"
+    },
+    {
+      "key": "DK",
+      "country": "Danemark"
+    },
+    {
+      "key": "EG",
+      "country": "Égypte"
+    },
+    {
+      "key": "ER",
+      "country": "Érythrée"
+    },
+    {
+      "key": "EE",
+      "country": "Estonie"
+    },
+    {
+      "key": "ET",
+      "country": "Éthiopie"
+    },
+    {
+      "key": "FI",
+      "country": "Finlande"
+    },
+    {
+      "key": "FR",
+      "country": "France"
+    },
+    {
+      "key": "GM",
+      "country": "Gambie"
+    },
+    {"key": "GE", "country": "Géorgie"},
+    {
+      "key": "DE",
+      "country": "Allemagne"
+    },
+    {
+      "key": "GH",
+      "country": "Ghana"
+    },
+    {
+      "key": "GR",
+      "country": "Grèce"
+    },
+    {
+      "key": "GL",
+      "country": "Groenland"
+    },
+    {
+      "key": "GW",
+      "country": "Guinée-Bissau"
+    },
+    {
+      "key": "HU",
+      "country": "Hongrie"
+    },
+    {
+      "key": "IS",
+      "country": "Islande"
+    },
+    {
+      "key": "IN",
+      "country": "Inde"
+    },
+    {
+      "key": "ID",
+      "country": "Indonésie"
+    },
+    {
+      "key": "IR",
+      "country": "Iran"
+    },
+    {
+      "key": "IQ",
+      "country": "Irak"
+    },
+    {
+      "key": "IE",
+      "country": "Irlande"
+    },
+    {
+      "key": "IL",
+      "country": "Israël"
+    },
+    {
+      "key": "IT",
+      "country": "Italie"
+    },
+    {
+      "key": "JP",
+      "country": "Japon"
+    },
+    {
+      "key": "JM",
+      "country": "Jamaïque"
+    },
+    {
+      "key": "JO",
+      "country": "Jordanie"
+    },
+    {
+      "key": "KE",
+      "country": "Kenya"
+    },
+    {
+      "key": "KW",
+      "country": "Koweït"
+    },
+    {
+      "key": "LA",
+      "country": "Laos"
+    },
+    {
+      "key": "LB",
+      "country": "Liban"
+    },
+    {
+      "key": "LY",
+      "country": "Libye"
+    },
+    {
+      "key": "LS",
+      "country": "Lesotho"
+    },
+    {
+      "key": "LU",
+      "country": "Luxembourg"
+    },
+    {
+      "key": "MO",
+      "country": "Macao, Chine"
+    },
+    {
+      "key": "MW",
+      "country": "Malawi"
+    },
+    {
+      "key": "MY",
+      "country": "Malaisie"
+    },
+    {
+      "key": "MR",
+      "country": "Mauritanie"
+    },
+    {
+      "key": "MX",
+      "country": "Mexique"
+    },
+    {
+      "key": "MC",
+      "country": "Monaco"
+    },
+    {
+      "key": "MA",
+      "country": "Maroc"
+    },
+    {
+      "key": "MZ",
+      "country": "Mozambique"
+    },
+    {
+      "key": "NA",
+      "country": "Namibie"
+    },
+    {
+      "key": "NP",
+      "country": "Népal"
+    },
+    {
+      "key": "NL",
+      "country": "Niederlande"
+    },
+    {
+      "key": "NZ",
+      "country": "Nouvelle-Zélande"
+    },
+    {
+      "key": "NG",
+      "country": "Nigeria"
+    },
+    {
+      "key": "NO",
+      "country": "Norvège"
+    },
+    {
+      "key": "OM",
+      "country": "Oman"
+    },
+    {
+      "key": "PK",
+      "country": "Pakistan"
+    },
+    {
+      "key": "PS",
+      "country": "Palestine"
+    },
+    {
+      "key": "PG",
+      "country": "Papouasie-Nouvelle-Guinée"
+    },
+    {
+      "key": "PH",
+      "country": "Philippines"
+    },
+    {
+      "key": "PL",
+      "country": "Pologne"
+    },
+    {
+      "key": "PT",
+      "country": "Portugal"
+    },
+    {
+      "key": "PR",
+      "country": "Porto Rico"
+    },
+    {
+      "key": "QA",
+      "country": "Qatar"
+    },
+    {
+      "key": "RO",
+      "country": "Roumanie"
+    },
+    {
+      "key": "RU",
+      "country": "Russie"
+    },
+    {
+      "key": "RW",
+      "country": "Rwanda"
+    },
+    {
+      "key": "ST",
+      "country": "Sao Tomé-et-Principe"
+    },
+    {
+      "key": "SA",
+      "country": "Arabie Saoudite"
+    },
+    {
+      "key": "SL",
+      "country": "Sierra Leone"
+    },
+    {
+      "key": "SG",
+      "country": "Singapour"
+    },
+    {
+      "key": "SO",
+      "country": "Somalie"
+    },
+    {
+      "key": "ZA",
+      "country": "Afrique du Sud"
+    },
+    {
+      "key": "SD",
+      "country": "Soudan"
+    },
+    {
+      "key": "SE",
+      "country": "Suède"
+    },
+    {
+      "key": "SY",
+      "country": "Syrie"
+    },
+    {
+      "key": "TZ",
+      "country": "Tanzanie"
+    },
+    {
+      "key": "TH",
+      "country": "Thaïlande"
+    },
+    {
+      "key": "TL",
+      "country": "Timor oriental"
+    },
+    {
+      "key": "TT",
+      "country": "Trinité-et-Tobago"
+    },
+    {
+      "key": "TN",
+      "country": "Tunisie"
+    },
+    {
+      "key": "TR",
+      "country": "Turquie"
+    },
+    {
+      "key": "UG",
+      "country": "Ouganda"
+    },
+    {
+      "key": "AE",
+      "country": "Émirats arabes unis"
+    },
+    {
+      "key": "GB",
+      "country": "Royaume-Uni"
+    },
+    {
+      "key": "US",
+      "country": "États-Unis"
+    },
+    {
+      "key": "VN",
+      "country": "Vietnam"
+    },
+    {
+      "key": "YE",
+      "country": "Yémen"
+    },
+    {
+      "key": "ZM",
+      "country": "Zambie"
+    },
+    {
+      "key": "ZW",
+      "country": "Zimbabwe"
+    },
+    {
+      "key": "HK",
+      "country": "Chine Hong Kong"
+    },
+    {
+        "key": "KM",
+        "country": "Comores"
+    },
+    {
+        "key": "DJ",
+        "country": "Djibouti"
+    },
+    {
+        "key": "CY",
+        "country": "Chypre"
+    },
+    {
+        "key": "ES",
+        "country": "Espagne"
+    },
+    {
+        "key": "CH",
+        "country": "Suisse"
+    }
+]

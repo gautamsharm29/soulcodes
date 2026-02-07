@@ -1,0 +1,395 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: s64a02IlRS84n5sL9Bz9LMVPpWM=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: 0D4h5Ljk5gec1hewV7npVIo/XiY=
+
+Name: lib/arm64-v8a/libMNN.so
+SHA1-Digest: 4IjogUry7d5AfGjt2E239x1XsGA=
+
+Name: lib/arm64-v8a/libMNN_CL.so
+SHA1-Digest: orcCyFbHeIB3HwAzNhBNmMdzHtw=
+
+Name: lib/arm64-v8a/libMNN_Express.so
+SHA1-Digest: ouRP+eRt2FvJImwzPF0aHhQf1uU=
+
+Name: lib/arm64-v8a/libMomoSoundAndroid.so
+SHA1-Digest: LEJ+U+f2tNKBD8buq81IMFoBwLg=
+
+Name: lib/arm64-v8a/libRTCFFmpeg.so
+SHA1-Digest: yM7jqzS56IzQ6+7WKbbWts0DkB8=
+
+Name: lib/arm64-v8a/libSqliteLint-lib.so
+SHA1-Digest: K7x8ZphyUfwj5sccX4s5wz4gOBg=
+
+Name: lib/arm64-v8a/libVoAACEncoder.so
+SHA1-Digest: SW0NKYodkSp3L+MKHnUXijKOOGc=
+
+Name: lib/arm64-v8a/libagora-fdkaac.so
+SHA1-Digest: Mx+HtF1WgGJlprBeEzdYcEApH8E=
+
+Name: lib/arm64-v8a/libagora-ffmpeg.so
+SHA1-Digest: n6JqSASp7erHyhPe1mQrewJnhk4=
+
+Name: lib/arm64-v8a/libagora-rtc-sdk.so
+SHA1-Digest: 1h04vhrbb90v3Ixu6y4dYywMNUk=
+
+Name: lib/arm64-v8a/libagora-soundtouch.so
+SHA1-Digest: hmVuKkij4CoMBzwlo2wjQ6hB42k=
+
+Name: lib/arm64-v8a/libagora_ai_echo_cancellation_extension.so
+SHA1-Digest: jG6CtzE7EL24PCsCtom+kO3PT3Y=
+
+Name: lib/arm64-v8a/libagora_ai_noise_suppression_extension.so
+SHA1-Digest: 7UZiamz5fK9kEPIgd4J2pKi/GiY=
+
+Name: lib/arm64-v8a/libagora_audio_beauty_extension.so
+SHA1-Digest: kRHXToQogq6PnYWPB8Fytv1dYpk=
+
+Name: lib/arm64-v8a/libagora_video_decoder_extension.so
+SHA1-Digest: cTmLW3bQE6cvfFbaiY5wVJhzyRc=
+
+Name: lib/arm64-v8a/libagora_video_encoder_extension.so
+SHA1-Digest: bRDdE7fiE92Lt/SBWEyglInDI2U=
+
+Name: lib/arm64-v8a/libaosl.so
+SHA1-Digest: a1K4FveUo70WcIKYcHTlc9mrubU=
+
+Name: lib/arm64-v8a/libapm-congressRender.so
+SHA1-Digest: XheHt6HtfD73DRE/3N+LbNJn87E=
+
+Name: lib/arm64-v8a/libarcore_sdk_c.so
+SHA1-Digest: Yo6buwAHe12LfqRsOPyl9mN6HzU=
+
+Name: lib/arm64-v8a/libarcore_sdk_jni.so
+SHA1-Digest: duNL5UaA6gt47bo5cDUVOp72lOk=
+
+Name: lib/arm64-v8a/libaudioeffect.so
+SHA1-Digest: S7y/MdcXBfGoDsducfEc4DqL3iI=
+
+Name: lib/arm64-v8a/libbdaudioeffect.so
+SHA1-Digest: wyUGjRtiJOZgRYHFY+PwNqFCLgU=
+
+Name: lib/arm64-v8a/libbitmoji_client.so
+SHA1-Digest: xJRGM75bVMjtac1FgT47xhHBW/o=
+
+Name: lib/arm64-v8a/libbrotli.so
+SHA1-Digest: dioatzHeyoqTP/5eylaSsvOm3d0=
+
+Name: lib/arm64-v8a/libbsdiff.so
+SHA1-Digest: CqS9mtbuiBKxtnn5KUNHGzfYVtw=
+
+Name: lib/arm64-v8a/libc++.so
+SHA1-Digest: j/pCx3ofPivJkvRZ/HhnIubgbiA=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA1-Digest: hHGk7a+O8lllRkLvnZTCb6dPyxs=
+
+Name: lib/arm64-v8a/libcoded.so
+SHA1-Digest: lN9ebeg5IztPPsK1BPm86x/muO8=
+
+Name: lib/arm64-v8a/libcoded_jni.so
+SHA1-Digest: HheSLxW0C66l+ngUT75jJwxRv+Q=
+
+Name: lib/arm64-v8a/libcongressUtil.so
+SHA1-Digest: CVWRokGG3nchLaF/bLR2jRPTwZM=
+
+Name: lib/arm64-v8a/libcosmosffmpeg.so
+SHA1-Digest: o8YoHvmlrol0CvK7xt+enc5HKdc=
+
+Name: lib/arm64-v8a/libcrashlytics-common.so
+SHA1-Digest: /0sg/d8ciRV2sB9vxVcPJf3ZFpk=
+
+Name: lib/arm64-v8a/libcrashlytics-handler.so
+SHA1-Digest: AC7r44HYWgzUS1fGFT/Yo9gam7A=
+
+Name: lib/arm64-v8a/libcrashlytics-trampoline.so
+SHA1-Digest: c2ictF95Z+hljd131p457dpncpw=
+
+Name: lib/arm64-v8a/libcrashlytics.so
+SHA1-Digest: 6pTmXJWJe3d3M+s144Lh0CUk46g=
+
+Name: lib/arm64-v8a/libcurl.so
+SHA1-Digest: KfWJdAvDcoQ4VMGWZcJWA9Re5cA=
+
+Name: lib/arm64-v8a/libcvcontainer.so
+SHA1-Digest: Dsgvoo378KjdfISl1kGqladxcEc=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: 2QroeYLrBWw5bbYB9vLjZMnYZKg=
+
+Name: lib/arm64-v8a/libdu.so
+SHA1-Digest: okqNcCAbLlO5swQ1XAuzPbswRjg=
+
+Name: lib/arm64-v8a/libeffect.so
+SHA1-Digest: 1IuWaxmyFl9ynbU88AeeM5PF5lc=
+
+Name: lib/arm64-v8a/libencryption.so
+SHA1-Digest: OsEiYSu2MKimZajt3FZg4TAFy0M=
+
+Name: lib/arm64-v8a/libevent.so
+SHA1-Digest: pjQeJlF6NimEflqFnWseeykePis=
+
+Name: lib/arm64-v8a/libglog.so
+SHA1-Digest: 50TP43mbAZJMKgNrUkyjI38+efA=
+
+Name: lib/arm64-v8a/libijkaudioprocess.so
+SHA1-Digest: IAJUgbNWz0AXi4SFMXrrljPTnlg=
+
+Name: lib/arm64-v8a/libijkconfplayer.so
+SHA1-Digest: SrC9/JtSlxPaJL8xjeC8Dnjm7DQ=
+
+Name: lib/arm64-v8a/libijklivesdl.so
+SHA1-Digest: SYocSHcST30nj36/Nr7lMEHuaX4=
+
+Name: lib/arm64-v8a/libijkplayer.so
+SHA1-Digest: HdIvEhfvaXT4STeD/gWImP4bZE0=
+
+Name: lib/arm64-v8a/libijkstreamer.so
+SHA1-Digest: iggVfekrnOXyzw80lOISqJ8voHM=
+
+Name: lib/arm64-v8a/libio-canary.so
+SHA1-Digest: PuE5nqDvLo7916Zq0VTG/U+FJg0=
+
+Name: lib/arm64-v8a/libmatrix-artmisc.so
+SHA1-Digest: 3CzeD7eXoT745xwXgjBwXl4A2Gs=
+
+Name: lib/arm64-v8a/libmatrix-hookcommon.so
+SHA1-Digest: jm+2QcIa9zkZzTg0d3f7ORcvR2E=
+
+Name: lib/arm64-v8a/libmatrix-memoryhook.so
+SHA1-Digest: XPrdianPYfxXGBo3DMYIApXJK9g=
+
+Name: lib/arm64-v8a/libmatrix-pthreadhook.so
+SHA1-Digest: t9QzT82xRbuSX2dRqN33IhHdOII=
+
+Name: lib/arm64-v8a/libmatrix_hprof_analyzer.so
+SHA1-Digest: NtVX2CeF0ZEYDUNkmKd70PT6Bhc=
+
+Name: lib/arm64-v8a/libmatrix_mem_util.so
+SHA1-Digest: wsZwJ1DkD9cigmotvI+dG6czq/0=
+
+Name: lib/arm64-v8a/libmdlog.so
+SHA1-Digest: 4eXH3So8UiPiilw4MTBZIWQL59I=
+
+Name: lib/arm64-v8a/libmediabase.so
+SHA1-Digest: h85pEhPj/frjdi0Bj77KS55eJwc=
+
+Name: lib/arm64-v8a/libmessage_crypto_android.so
+SHA1-Digest: FPj0F8p+7BqdCo8LKX1AheDZZmE=
+
+Name: lib/arm64-v8a/libmjni.so
+SHA1-Digest: iw8kXdMMBSS7HniudeXd2+Q6W3M=
+
+Name: lib/arm64-v8a/libmkjni.so
+SHA1-Digest: GLMCD1HSMwCeDvR8CSJvgfRGPHE=
+
+Name: lib/arm64-v8a/libmmcrypto.so
+SHA1-Digest: uqc89Myv1kGARwRjLcHvwDIpQ1Q=
+
+Name: lib/arm64-v8a/libmmcv_api_ardetect.so
+SHA1-Digest: 2p2rtrcLqw2RID+v/JHip4EY4Wo=
+
+Name: lib/arm64-v8a/libmmcv_api_barenessdetect.so
+SHA1-Digest: z6nyb/SmOG3B4QsBN51yu8KqVas=
+
+Name: lib/arm64-v8a/libmmcv_api_base.so
+SHA1-Digest: kKfozRBLYOj3Bf8XhjGjd9KSG4E=
+
+Name: lib/arm64-v8a/libmmcv_api_beauty.so
+SHA1-Digest: QJeyTvh3FajCAXmNL6vkdGGdKtY=
+
+Name: lib/arm64-v8a/libmmcv_api_beautyscore.so
+SHA1-Digest: 71NIBxKbi4lx+Cq32Ne72tIMBGo=
+
+Name: lib/arm64-v8a/libmmcv_api_bodylandmark.so
+SHA1-Digest: nzY8khKBP3uWuHUIwH7ojLFyOpY=
+
+Name: lib/arm64-v8a/libmmcv_api_cartoonface.so
+SHA1-Digest: r7yCKfXzC4DloKHCuVD9RjGmt3I=
+
+Name: lib/arm64-v8a/libmmcv_api_datarecycle.so
+SHA1-Digest: J5c4zSICoFPyzdB1DDsvzYUa4G8=
+
+Name: lib/arm64-v8a/libmmcv_api_express.so
+SHA1-Digest: 1eOpZWxFHi1Fy7G5xTIkiMGdOXw=
+
+Name: lib/arm64-v8a/libmmcv_api_faceattributes.so
+SHA1-Digest: xmRcZyWCAXhwoeU4eBK3ZR2qDI0=
+
+Name: lib/arm64-v8a/libmmcv_api_facefeatures.so
+SHA1-Digest: yXloDc54NkuPbP+PaC7yk0BQJG0=
+
+Name: lib/arm64-v8a/libmmcv_api_facegender.so
+SHA1-Digest: tD6lj+F7vIhazvndUHgDaZMUQ3c=
+
+Name: lib/arm64-v8a/libmmcv_api_faceprocessor.so
+SHA1-Digest: G5wh/aiPeFxl4uw4AfwXKe1MkN0=
+
+Name: lib/arm64-v8a/libmmcv_api_facequality.so
+SHA1-Digest: a04aP42VhTnzse4HNRdzOvaL0uM=
+
+Name: lib/arm64-v8a/libmmcv_api_facerecog4pet.so
+SHA1-Digest: 2g0Z3xqOovpaJfG3wFjb2flQv7c=
+
+Name: lib/arm64-v8a/libmmcv_api_facerecognition.so
+SHA1-Digest: lI47DdmIG4M8wMRhVzCTLe2YJy4=
+
+Name: lib/arm64-v8a/libmmcv_api_facerigv3.so
+SHA1-Digest: oT1iaNSjiGOxmJZ69E+mA2HrbxI=
+
+Name: lib/arm64-v8a/libmmcv_api_flowextent.so
+SHA1-Digest: 71vb0RbRs4pRp+jPTMaJ0InA7aA=
+
+Name: lib/arm64-v8a/libmmcv_api_handdetectlandmark.so
+SHA1-Digest: uF5Qy0dSkZRfgnq6MnqtKnnOUsc=
+
+Name: lib/arm64-v8a/libmmcv_api_handgesture.so
+SHA1-Digest: O0R2oCmKXBxxifzl/fZKorcPER8=
+
+Name: lib/arm64-v8a/libmmcv_api_handlandmark.so
+SHA1-Digest: qsrw8iucGkyXK/ZwGZ5BO5jLCwA=
+
+Name: lib/arm64-v8a/libmmcv_api_handsg.so
+SHA1-Digest: 0zWK+WK0kpRYUgrXW1VXdR47X6o=
+
+Name: lib/arm64-v8a/libmmcv_api_imagequality.so
+SHA1-Digest: I32UCJi3rnYvJ585zZkYMPzxHQE=
+
+Name: lib/arm64-v8a/libmmcv_api_imgloader.so
+SHA1-Digest: xbw8EYQeXmUT2GVEtVqaUJbezIM=
+
+Name: lib/arm64-v8a/libmmcv_api_mangaface.so
+SHA1-Digest: IVAn2lGE/vHIqm/K45a5DFCTFvs=
+
+Name: lib/arm64-v8a/libmmcv_api_objectdetect.so
+SHA1-Digest: sYK/laum5TQIyGGUsl76yc6QaM8=
+
+Name: lib/arm64-v8a/libmmcv_api_objecttracker.so
+SHA1-Digest: ZyZZ0EgOowpvKdfbBQmLE63c0D4=
+
+Name: lib/arm64-v8a/libmmcv_api_pickercover.so
+SHA1-Digest: LVQDc0p2W7WXUrfz8e2tG8yq7xc=
+
+Name: lib/arm64-v8a/libmmcv_api_segmentation.so
+SHA1-Digest: Gp6q+yC+oUzXFo/WNX4FOTfMJe0=
+
+Name: lib/arm64-v8a/libmmcv_api_stylizeface.so
+SHA1-Digest: BP6qjh9EFVjGbAbUsQSlu1aV45c=
+
+Name: lib/arm64-v8a/libmmcv_api_tietieheart.so
+SHA1-Digest: swOMJokG+HmEhHQQXoG4Y4Tmfs8=
+
+Name: lib/arm64-v8a/libmmcv_api_videoprocessor.so
+SHA1-Digest: WhMdYBMk1545rttM223o1DwPfDU=
+
+Name: lib/arm64-v8a/libmmcv_base.so
+SHA1-Digest: hj/B2+kutfyOvWXPUnzFzSWo6Ek=
+
+Name: lib/arm64-v8a/libmmdns.so
+SHA1-Digest: UGTgq3n4z3nBdQiej2yobHzNX8E=
+
+Name: lib/arm64-v8a/libmmfile.so
+SHA1-Digest: 8BdODxaCEL/wHfg85uwRQmGMM9M=
+
+Name: lib/arm64-v8a/libmmkv.so
+SHA1-Digest: XY+gXisGoUBQRhNCIh6zot5+ib4=
+
+Name: lib/arm64-v8a/libmmsmses.so
+SHA1-Digest: HqL88/Z3jIIsSsi6jhJf/cqf1Tw=
+
+Name: lib/arm64-v8a/libmmssl.so
+SHA1-Digest: nyJcqFcxi7QSztYh0wA6ajFzObs=
+
+Name: lib/arm64-v8a/libmomo_opus.so
+SHA1-Digest: 10HDNTsj9uhvlT7bfPHk2ugQ88s=
+
+Name: lib/arm64-v8a/libmonet.so
+SHA1-Digest: p2zHWuEcORk6lHFB6rm/0jBfVVQ=
+
+Name: lib/arm64-v8a/libphoton_im.so
+SHA1-Digest: D/9PFbroaOp0u26IMNG2yIR9Wdc=
+
+Name: lib/arm64-v8a/libphoton_im_jni.so
+SHA1-Digest: SZ5wCH+mysACXhVNXEBrzBnFuG4=
+
+Name: lib/arm64-v8a/libpngdecoder.so
+SHA1-Digest: jFK9XGSuXy75cLRJxXQFsZ4BVS0=
+
+Name: lib/arm64-v8a/libprotobuf.so
+SHA1-Digest: AL8vLMIf/SQtOhZLnPsrfwZY+Uo=
+
+Name: lib/arm64-v8a/libqcloud_asr_realtime.so
+SHA1-Digest: x68tT7qb9ZyS9Xuvugs25rovckw=
+
+Name: lib/arm64-v8a/libquickjs-android.so
+SHA1-Digest: 8xyWdV+3PCnbwXGxhoWo1VEN06I=
+
+Name: lib/arm64-v8a/libquickjs.so
+SHA1-Digest: 2PvnMyMtUdUTJBSY6TMgybX2gnk=
+
+Name: lib/arm64-v8a/librifle.so
+SHA1-Digest: WXlcM3eBzWTx3Pnj2YVjwCTlE3Y=
+
+Name: lib/arm64-v8a/libsabineSdk.so
+SHA1-Digest: qXto5qqnqxqgK14cR9cilrwLBwQ=
+
+Name: lib/arm64-v8a/libsevenz.so
+SHA1-Digest: RKP62Vkm00QQ8rS9zFSGoz0vIAs=
+
+Name: lib/arm64-v8a/libsharedId.so
+SHA1-Digest: XuDdhL0GoJVP8xXg2oA+ECqogtQ=
+
+Name: lib/arm64-v8a/libsmses.so
+SHA1-Digest: gljYyKs1xmRYrwSMI7i6mS2RnRc=
+
+Name: lib/arm64-v8a/libsoundtouch.so
+SHA1-Digest: yaE3HfZ1/+coqtX01UtKvmJAT70=
+
+Name: lib/arm64-v8a/libtrace-canary.so
+SHA1-Digest: MTDHiKy286uCzAo2odHeu4bNv+s=
+
+Name: lib/arm64-v8a/libucrop.so
+SHA1-Digest: t5sKOnlJLzU6MwzWdAngLPNYZ1g=
+
+Name: lib/arm64-v8a/libvideo_dec.so
+SHA1-Digest: cz1/4sPXEsFEZTmVrSYvk16lHoI=
+
+Name: lib/arm64-v8a/libvideo_enc.so
+SHA1-Digest: 8wE9kEX6qmpoKu356RPb/31HOdo=
+
+Name: lib/arm64-v8a/libwechatbacktrace.so
+SHA1-Digest: KgUKM+Qwcc+1knRx8AjP+5rkffc=
+
+Name: lib/arm64-v8a/libwpadata.so
+SHA1-Digest: uUQ9Sgf4WHISp8ciUzc7R3MDpLA=
+
+Name: lib/arm64-v8a/libx264encoder.so
+SHA1-Digest: bslMoqjeK9PO3F64/lBczUC1zxw=
+
+Name: lib/arm64-v8a/libxeengine.so
+SHA1-Digest: HcwDaVaWMD984+26EenJXLHimR4=
+
+Name: lib/arm64-v8a/libxegiftplayer.so
+SHA1-Digest: q+uEjyVjS9d3bH/qS/OjElYLvYk=
+
+Name: lib/arm64-v8a/libxengine_lua_patch.so
+SHA1-Digest: jehCXIEoujlmCBYMnOPU23E0kT0=
+
+Name: lib/arm64-v8a/libxgif.so
+SHA1-Digest: qQo54Mg0q2tZUKrOnOFtYT/78P8=
+
+Name: lib/arm64-v8a/libxmedia.so
+SHA1-Digest: 44MSfTRBibWNPdvuPOKTuUlHDN8=
+
+Name: lib/arm64-v8a/libyuvtools.so
+SHA1-Digest: VHZdKBLV2WKZ5scLc789sjisTGg=
+
+Name: lib/arm64-v8a/libyuvutils.so
+SHA1-Digest: lFL+SY2aSdgev1+MWS4Rui/EJGU=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+

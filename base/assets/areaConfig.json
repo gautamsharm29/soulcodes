@@ -1,0 +1,786 @@
+{
+  "areaConfig": {
+    "ar": {
+      "theme": 1,
+      "skinTheme": 1,
+      "apiHost": "https://api.soulchill.live",
+      "appId": "a3f97aa892ab851339989bdc6f4797b3",
+      "imApHost": "cosmos-im-ap-hw.immomo.com",
+      "imApiHost": "cosmos-im-api-hw.immomo.com",
+      "pushHost": "paas-push-api-hw.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw.immomo.com",
+      "privacyUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_ar",
+      "userUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_ar",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "8.219.0.247": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "8.219.244.29": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": ""
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "people": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "newGreeting": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        },
+        "giftsWall": {
+          "desc": "礼物墙"
+        },
+        "rings": {
+          "desc": "戒指"
+        },
+        "honor": {
+          "desc": "荣誉"
+        },
+        "cp": {
+          "desc": "右上方CP入口"
+        }
+      }
+    },
+    "th": {
+      "theme": 1,
+      "skinTheme": 1,
+      "apiHost": "https://api.soulchill.live",
+      "appId": "a3f97aa892ab851339989bdc6f4797b3",
+      "imApHost": "cosmos-im-ap-hw.immomo.com",
+      "imApiHost": "cosmos-im-api-hw.immomo.com",
+      "pushHost": "paas-push-api-hw.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw.immomo.com",
+      "privacyUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_en",
+      "userUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_en",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "8.219.0.247": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "8.219.244.29": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": ""
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "people": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "newGreeting": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        },
+        "giftsWall": {
+          "desc": "礼物墙"
+        },
+        "rings": {
+          "desc": "戒指"
+        },
+        "honor": {
+          "desc": "荣誉"
+        },
+        "cp": {
+          "desc": "右上方CP入口"
+        }
+      }
+    },
+    "zh": {
+      "theme": 2,
+      "skinTheme": 2,
+      "apiHost": "https://api.soulchill.live",
+      "appId": "a3f97aa892ab851339989bdc6f4797b3",
+      "imApHost": "cosmos-im-ap-hw.immomo.com",
+      "imApiHost": "cosmos-im-api-hw.immomo.com",
+      "pushHost": "paas-push-api-hw.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw.immomo.com",
+      "privacyUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_en",
+      "userUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_en",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "8.219.0.247": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "8.219.244.29": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": ""
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "people": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "newGreeting": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        },
+        "giftsWall": {
+          "desc": "礼物墙"
+        },
+        "rings": {
+          "desc": "戒指"
+        },
+        "honor": {
+          "desc": "荣誉"
+        },
+        "cp": {
+          "desc": "右上方CP入口"
+        }
+      }
+    },
+    "en": {
+      "theme": 2,
+      "skinTheme": 2,
+      "apiHost": "https://api.soulchill.live",
+      "appId": "a3f97aa892ab851339989bdc6f4797b3",
+      "imApHost": "cosmos-im-ap-hw.immomo.com",
+      "imApiHost": "cosmos-im-api-hw.immomo.com",
+      "pushHost": "paas-push-api-hw.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw.immomo.com",
+      "privacyUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_en",
+      "userUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_en",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "8.219.0.247": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "8.219.244.29": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": ""
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "people": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "newGreeting": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        },
+        "giftsWall": {
+          "desc": "礼物墙"
+        },
+        "rings": {
+          "desc": "戒指"
+        },
+        "honor": {
+          "desc": "荣誉"
+        },
+        "cp": {
+          "desc": "右上方CP入口"
+        }
+      }
+    },
+    "tr": {
+      "theme": 1,
+      "skinTheme": 1,
+      "apiHost": "https://api.soulchill.live",
+      "appId": "a3f97aa892ab851339989bdc6f4797b3",
+      "imApHost": "cosmos-im-ap-hw.immomo.com",
+      "imApiHost": "cosmos-im-api-hw.immomo.com",
+      "pushHost": "paas-push-api-hw.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw.immomo.com",
+      "privacyUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_en",
+      "userUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_en",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "8.219.0.247": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "8.219.244.29": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": ""
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "people": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "newGreeting": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        },
+        "giftsWall": {
+          "desc": "礼物墙"
+        },
+        "rings": {
+          "desc": "戒指"
+        },
+        "honor": {
+          "desc": "荣誉"
+        },
+        "cp": {
+          "desc": "右上方CP入口"
+        }
+      }
+    },
+    "vi": {
+      "theme": 2,
+      "skinTheme": 2,
+      "apiHost": "https://api.soulchill.live",
+      "appId": "a3f97aa892ab851339989bdc6f4797b3",
+      "imApHost": "cosmos-im-ap-hw.immomo.com",
+      "imApiHost": "cosmos-im-api-hw.immomo.com",
+      "pushHost": "paas-push-api-hw.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw.immomo.com",
+      "privacyUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_en",
+      "userUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_en",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "8.219.0.247": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "8.219.244.29": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": ""
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "people": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "newGreeting": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        },
+        "giftsWall": {
+          "desc": "礼物墙"
+        },
+        "rings": {
+          "desc": "戒指"
+        },
+        "honor": {
+          "desc": "荣誉"
+        },
+        "cp": {
+          "desc": "右上方CP入口"
+        }
+      }
+    },
+    "ch": {
+      "theme": 2,
+      "skinTheme": 2,
+      "apiHost": "https://api.soulchill.live",
+      "appId": "a3f97aa892ab851339989bdc6f4797b3",
+      "imApHost": "cosmos-im-ap-hw.immomo.com",
+      "imApiHost": "cosmos-im-api-hw.immomo.com",
+      "pushHost": "paas-push-api-hw.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw.immomo.com",
+      "privacyUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_en",
+      "userUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_en",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "8.219.0.247": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "8.219.244.29": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": ""
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "people": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "newGreeting": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        },
+        "giftsWall": {
+          "desc": "礼物墙"
+        },
+        "rings": {
+          "desc": "戒指"
+        },
+        "honor": {
+          "desc": "荣誉"
+        },
+        "cp": {
+          "desc": "右上方CP入口"
+        }
+      }
+    },
+    "pt": {
+      "theme": 2,
+      "skinTheme": 2,
+      "apiHost": "https://api-us.soulchill.live",
+      "appId": "ce6c8ceb3571e1d7fcc4907465f97fba",
+      "imApHost": "cosmos-im-ap-hw-us1.immomo.com",
+      "imApiHost": "cosmos-im-api-hw-us1.immomo.com",
+      "pushHost": "paas-push-api-hw-us1.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw-us1.immomo.com",
+      "privacyUrl": "https://h-ue1.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_pt",
+      "userUrl": "https://h-ue1.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_pt",
+      "helloDataHost": "https://melon-gateway-useast.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "47.252.19.238": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "47.253.14.183": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": "客户端新用户引导"
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "content": "",
+          "relation": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        }
+      },
+      "match": {
+        "genderFilter": {
+          "M": "性别开关，男性可见"
+        }
+      }
+    },
+    "fr": {
+      "theme": 2,
+      "skinTheme": 2,
+      "apiHost": "https://api-us.soulchill.live",
+      "appId": "ce6c8ceb3571e1d7fcc4907465f97fba",
+      "imApHost": "cosmos-im-ap-hw-us1.immomo.com",
+      "imApiHost": "cosmos-im-api-hw-us1.immomo.com",
+      "pushHost": "paas-push-api-hw-us1.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw-us1.immomo.com",
+      "privacyUrl": "https://h-ue1.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_pt",
+      "userUrl": "https://h-ue1.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_pt",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "47.252.19.238": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "47.253.14.183": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": "客户端新用户引导"
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "content": "",
+          "relation": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        }
+      },
+      "match": {
+        "genderFilter": {
+          "M": "性别开关，男性可见"
+        }
+      }
+    },
+    "de": {
+      "theme": 2,
+      "skinTheme": 2,
+      "apiHost": "https://api-us.soulchill.live",
+      "appId": "ce6c8ceb3571e1d7fcc4907465f97fba",
+      "imApHost": "cosmos-im-ap-hw-us1.immomo.com",
+      "imApiHost": "cosmos-im-api-hw-us1.immomo.com",
+      "pushHost": "paas-push-api-hw-us1.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw-us1.immomo.com",
+      "privacyUrl": "https://h-ue1.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_pt",
+      "userUrl": "https://h-ue1.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_pt",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "47.252.19.238": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "47.253.14.183": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": "客户端新用户引导"
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "content": "",
+          "relation": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        }
+      },
+      "match": {
+        "genderFilter": {
+          "M": "性别开关，男性可见"
+        }
+      }
+    },
+    "gcc": {
+      "theme": 1,
+      "skinTheme": 3,
+      "apiHost": "https://api.soulchill.live",
+      "appId": "a3f97aa892ab851339989bdc6f4797b3",
+      "imApHost": "cosmos-im-ap-hw.immomo.com",
+      "imApiHost": "cosmos-im-api-hw.immomo.com",
+      "pushHost": "paas-push-api-hw.immomo.com",
+      "pushLogHost": "paas-push-api-log-hw.immomo.com",
+      "privacyUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=self_ar",
+      "userUrl": "https://h.soulchill.live/fep/momo/fe-fproject/live-soulchill-character/protocol.html?_bid=1000544&pid=user_ar",
+      "helloDataHost": "https://melon-gateway-os.immomo.com/datawarehouse/soulchill",
+      "imIpList": {
+        "8.219.0.247": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ],
+        "8.219.244.29": [
+          "8001",
+          "8002",
+          "8003",
+          "8004",
+          "8005",
+          "8006"
+        ]
+      },
+      "app": {
+        "planet": {
+          "desc": "星球按钮",
+          "guide": {
+            "desc": ""
+          }
+        },
+        "live": {
+          "desc": "直播按钮"
+        },
+        "feed": {
+          "desc": "数据流按钮",
+          "moment": {},
+          "people": {},
+          "following": {}
+        },
+        "message": {
+          "desc": "消息按钮",
+          "newGreeting": "",
+          "frontCheck": false
+        },
+        "user": {
+          "desc": "星球按钮"
+        }
+      },
+      "profile": {
+        "moments": {
+          "desc": "moments选项卡"
+        },
+        "giftsWall": {
+          "desc": "礼物墙"
+        },
+        "rings": {
+          "desc": "戒指"
+        },
+        "honor": {
+          "desc": "荣誉"
+        },
+        "cp": {
+          "desc": "右上方CP入口"
+        }
+      }
+    }
+  }
+}
